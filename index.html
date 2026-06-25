@@ -96,23 +96,24 @@
       color: #fff;
       font-size: 0.9rem;
     }
-      .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 15px;
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
       margin-top: 20px;
     }
     .gallery img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
+      max-width: 100%;
+      width: auto;
+      height: auto;
       border-radius: 12px;
       box-shadow: 0 6px 15px rgba(0,0,0,0.15);
       transition: transform 0.3s ease, box-shadow 0.3s ease;
       cursor: pointer;
     }
     .gallery img:hover {
-      transform: scale(1.05);
+      transform: scale(1.02);
       box-shadow: 0 10px 25px rgba(0,0,0,0.25);
     }
   </style>
@@ -128,7 +129,7 @@
     <img src="photo1.jpeg" alt="Profile Photo" class="profile-photo" />
 
     <h1 data-en="Abhishek Pandurang Avhad" data-mr="अभिषेक पांडुरंग आव्हाड">Abhishek Pandurang Avhad</h1>
-    <p data-en="Assistant Software Engineer (L2) | AMC Bridge" data-mr="सहाय्यक सॉफ्टवेअर इंजिनिअर | एएमसी ब्रिज">Assistant Software Engineer (L2) | AMC Bridge</p>
+    <p data-en="Assistant Software Engineer (L2) | AMC Bridge" data-mr=" सॉफ्टवेअर इंजिनिअर | एएमसी ब्रिज"> Software Engineer | AMC Bridge</p>
   </header>
 
   <div class="container">
@@ -141,10 +142,11 @@
         <div class="info-item"><span class="label" data-en="Native Place:" data-mr="मूळ गाव:">Native Place:</span> <span data-en="Sinnar, Nashik" data-mr="सिन्नर, नाशिक">Sinnar, Nashik</span></div>
         <div class="info-item"><span class="label" data-en="Religion:" data-mr="धर्म:">Religion:</span> <span data-en="Hindu" data-mr="हिंदू">Hindu</span></div>
         <div class="info-item"><span class="label" data-en="Caste:" data-mr="जात:">Caste:</span> <span data-en="Vanjari" data-mr="वंजारी">Vanjari</span></div>
-        <div class="info-item"><span class="label" data-en="Complexion:" data-mr="वर्ण:">Complexion:</span> <span data-en="Wheatish" data-mr="गहूवर्णी">Wheatish</span></div>
+        <div class="info-item"><span class="label" data-en="Zodiac Sign:" data-mr="रास:">Zodiac Sign:</span> <span data-en="Aries" data-mr="मेष">Aries</span></div>
+        <div class="info-item"><span class="label" data-en="Complexion:" data-mr="वर्ण:">Complexion:</span> <span data-en="Fair" data-mr="गोरा">Fair</span></div>
         <div class="info-item"><span class="label" data-en="Blood Group:" data-mr="रक्तगट:">Blood Group:</span> A +Ve</div>
         <div class="info-item"><span class="label" data-en="Education:" data-mr="शिक्षण:">Education:</span> MCA</div>
-        <div class="info-item"><span class="label" data-en="Profession:" data-mr="व्यवसाय:">Profession:</span> <span data-en="Asst. Software Engineer (L2), AMC Bridge (Pune)" data-mr="सॉफ्टवेअर इंजिनिअर, एएमसी ब्रिज (पुणे)">Asst. Software Engineer (L2), AMC Bridge (Pune)</span></div>
+        <div class="info-item"><span class="label" data-en="Profession:" data-mr="व्यवसाय:">Profession:</span> <span data-en="Software Engineer, AMC Bridge (Pune)" data-mr="सॉफ्टवेअर इंजिनिअर, एएमसी ब्रिज (पुणे)">Asst. Software Engineer (L2), AMC Bridge (Pune)</span></div>
         <div class="info-item"><span class="label" data-en="Hobbies:" data-mr="छंद:">Hobbies:</span> <span data-en="Gym, Travel, Chess" data-mr="जिम, प्रवास, बुद्धिबळ">Gym, Travel, Chess</span></div>
       </div>
     </div>
@@ -162,9 +164,9 @@
     <div class="card">
       <h2 data-en="Photo Gallery" data-mr="फोटो गॅलरी">Photo Gallery</h2>
       <div class="gallery">
-        <img src="photo1.jpeg" alt="Gallery Photo" />
-        <img src="photo2.jpeg" alt="Gallery Photo" />
-        <img src="photo3.jpeg" alt="Gallery Photo" />
+        <img src="photo1.jpeg" alt="Gallery Photo 1" />
+        <img src="photo2.jpeg" alt="Gallery Photo 2" />
+        <img src="photo3.jpeg" alt="Gallery Photo 3" />
       </div>
     </div>
 
