@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek Avhad | Marriage Biodata</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #fff7f2;
+      color: #3a2a24;
+    }
+    header {
+      background: linear-gradient(135deg, #b76e79, #f3c5c5);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+    }
+    .lang-switch {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+    }
+    .lang-switch button {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 6px 12px;
+      margin-left: 5px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .lang-switch button.active {
+      background: #fff;
+      color: #b76e79;
+    }
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 2.3rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin: 0;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+    .profile-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      background: #eee;
+      margin-bottom: 10px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      padding: 28px;
+      margin-bottom: 30px;
+      border-top: 4px solid #b76e79;
+    }
+    .card h2 {
+      margin-top: 0;
+      margin-bottom: 18px;
+      color: #b76e79;
+      font-size: 1.5rem;
+      text-align: center;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px 30px;
+    }
+    .info-item {
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+    .label {
+      font-weight: 600;
+      color: #6a3f3f;
+    }
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #b76e79;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+      .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="lang-switch">
+      <button class="active" onclick="setLang('en')">English</button>
+      <button onclick="setLang('mr')">मराठी</button>
+    </div>
+
+    <img src="photo1.jpeg" alt="Profile Photo" class="profile-photo" />
+
+    <h1 data-en="Abhishek Pandurang Avhad" data-mr="अभिषेक पांडुरंग आव्हाड">Abhishek Pandurang Avhad</h1>
+    <p data-en="Assistant Software Engineer (L2) | AMC Bridge" data-mr="सहाय्यक सॉफ्टवेअर इंजिनिअर | एएमसी ब्रिज">Assistant Software Engineer (L2) | AMC Bridge</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2 data-en="Personal Details" data-mr="वैयक्तिक माहिती">Personal Details</h2>
+      <div class="info-grid">
+        <div class="info-item"><span class="label" data-en="Date of Birth:" data-mr="जन्म तारीख:">Date of Birth:</span> <span data-en="18-Nov-2000" data-mr="१८-नोव्हेंबर-२०००">18-Nov-2000</span></div>
+        <div class="info-item"><span class="label" data-en="Height:" data-mr="उंची:">Height:</span> <span data-en="5 ft 7 in (171 cm)" data-mr="५ फूट ७ इंच (१७१ सेमी)">5 ft 7 in (171 cm)</span></div>
+        <div class="info-item"><span class="label" data-en="Native Place:" data-mr="मूळ गाव:">Native Place:</span> <span data-en="Sinnar, Nashik" data-mr="सिन्नर, नाशिक">Sinnar, Nashik</span></div>
+        <div class="info-item"><span class="label" data-en="Religion:" data-mr="धर्म:">Religion:</span> <span data-en="Hindu" data-mr="हिंदू">Hindu</span></div>
+        <div class="info-item"><span class="label" data-en="Caste:" data-mr="जात:">Caste:</span> <span data-en="Vanjari" data-mr="वंजारी">Vanjari</span></div>
+        <div class="info-item"><span class="label" data-en="Complexion:" data-mr="वर्ण:">Complexion:</span> <span data-en="Wheatish" data-mr="गहूवर्णी">Wheatish</span></div>
+        <div class="info-item"><span class="label" data-en="Blood Group:" data-mr="रक्तगट:">Blood Group:</span> A +Ve</div>
+        <div class="info-item"><span class="label" data-en="Education:" data-mr="शिक्षण:">Education:</span> MCA</div>
+        <div class="info-item"><span class="label" data-en="Profession:" data-mr="व्यवसाय:">Profession:</span> <span data-en="Asst. Software Engineer (L2), AMC Bridge (Pune)" data-mr="सॉफ्टवेअर इंजिनिअर, एएमसी ब्रिज (पुणे)">Asst. Software Engineer (L2), AMC Bridge (Pune)</span></div>
+        <div class="info-item"><span class="label" data-en="Hobbies:" data-mr="छंद:">Hobbies:</span> <span data-en="Gym, Travel, Chess" data-mr="जिम, प्रवास, बुद्धिबळ">Gym, Travel, Chess</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 data-en="Family Details" data-mr="कौटुंबिक माहिती">Family Details</h2>
+      <div class="info-grid">
+        <div class="info-item"><span class="label" data-en="Father:" data-mr="वडिलांचे नाव:">Father:</span> <span data-en="Late Pandurang Vitthal Avhad" data-mr="स्व. पांडुरंग विठ्ठल आव्हाड">Late Pandurang Vitthal Avhad</span></div>
+        <div class="info-item" style="grid-column: 1 / -1;"><span class="label" data-en="Mother:" data-mr="आईचे नाव:">Mother:</span> <span data-en="Late Smt. Sangita Avhad & Smt. Suchita Avhad" data-mr="स्व. संगीता आव्हाड आणि श्रीमती सुचिता आव्हाड">Late Smt. Sangita Avhad & Smt. Suchita Avhad</span></div>
+        <div class="info-item"><span class="label" data-en="Brother:" data-mr="भाऊ:">Brother:</span> <span data-en="Dipak Avhad (HR at Cupid Limited Sinnar, Unmarried)" data-mr="दीपक आव्हाड (एचआर, क्युपिड लिमिटेड सिन्नर, अविवाहित)">Dipak Avhad (HR at Cupid Limited Sinnar, Unmarried)</span></div>
+        <div class="info-item"><span class="label" data-en="Sister:" data-mr="बहीण:">Sister:</span> <span data-en="Disha Avhad (Studying, Unmarried)" data-mr="दिशा आव्हाड (शिक्षण घेत आहे, अविवाहित)">Disha Avhad (Studying, Unmarried)</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 data-en="Photo Gallery" data-mr="फोटो गॅलरी">Photo Gallery</h2>
+      <div class="gallery">
+        <img src="photo1.jpeg" alt="Gallery Photo" />
+        <img src="photo2.jpeg" alt="Gallery Photo" />
+        <img src="photo3.jpeg" alt="Gallery Photo" />
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 data-en="Contact Details" data-mr="संपर्क माहिती">Contact Details</h2>
+      <div class="info-grid">
+        <div class="info-item"><span class="label" data-en="Mobile:" data-mr="मोबाईल:">Mobile:</span> +91 7066622073</div>
+        <div class="info-item"><span class="label" data-en="Address:" data-mr="पत्ता:">Address:</span> <span data-en="Baner, Pune" data-mr="बाणेर, पुणे">Baner, Pune</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 Marriage Biodata | Abhishek Avhad
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+      document.querySelectorAll('.lang-switch button').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
